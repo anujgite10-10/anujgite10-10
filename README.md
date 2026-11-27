@@ -132,7 +132,7 @@ Extended the NEORV32 soft-core with **12+ custom SIMD instructions** for hardwar
 Full SoC CNN inference accelerator on Xilinx Artix-7 for real-time MRI interpretation. Custom HLS-generated 3×3 convolution + ReLU engine, MicroBlaze soft processor, AXI4-Stream + AXI DMA zero-copy streaming, embedded-C orchestration over a 32 KB shared AXI BRAM - **3× faster** than a CPU-only baseline.
 
 `Vitis HLS` `MicroBlaze` `AXI DMA` `Artix-7`
-[**→ Repo**](https://github.com/anujgite10-10/cnn_accelerator) · [**→ Details**](https://drive.google.com/file/d/1-Xm94dDitEUGF6MnpPqjKqL1Uro7rSw0/view?usp=sharing)
+[**→ Repo**](https://github.com/anujgite10-10/cnn_accelerator) · [**→ Details**](https://drive.google.com/file/d/1rGhs4OCVRPC3YJpY63kxEdLZqpzQNQxb/view)
 </details>
 
 <details>
