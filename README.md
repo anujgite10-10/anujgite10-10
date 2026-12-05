@@ -106,43 +106,13 @@ End-to-end framework to design, verify, and physically implement a security-hard
 </details>
 
 <details>
-<summary><b>🌱 SkyView AI-Autonomous Planetary Agricultural Intelligence System</b></summary>
-<br/>
-
-FPGA-accelerated sensor fusion & rain-prediction logic in Verilog on a Xilinx ZC706 - **4.2× throughput** over an ARM Cortex-A9 baseline at ~18k LUTs / ~25k FFs / 50 DSP48s / 25 BRAMs. Paired with an ESP32 + LoRa + MQTT telemetry layer and a multi-agent AI pipeline for hyperlocal forecasting and farmer alerts.
-
-`Verilog` `Zynq Fabric` `LoRa` `MQTT` `Multi-Agent AI`
-[**→ Repo**](https://github.com/vvinayakkk/skyview-ai.git) · [**→ Live Demo**](https://skyview-ai.vercel.app)
-</details>
-
-<details>
-<summary><b>⚙️ NeurISA - Custom RISC-V ISA Extension</b></summary>
-<br/>
-
-Extended the NEORV32 soft-core with **12+ custom SIMD instructions** for hardware-accelerated CNN/ML inference - encoding, decode logic & datapath in Verilog, with a dedicated CNN acceleration engine. Validated on Zynq-7000 ZC706 in Vivado: **13.3× inference speedup** vs. software baseline on MNIST.
-
-`NEORV32` `Custom SIMD ISA` `ModelSim` `Zynq-7000`
-[**→ Repo**](https://github.com/anujgite10-10/neurisa-riscv-cnn-accelerator.git)
-</details>
-
-<details>
-<summary><b>🩻 Real-Time MRI Analysis - CNN Inference Pipeline</b></summary>
-<br/>
-
-Full SoC CNN inference accelerator on Xilinx Artix-7 for real-time MRI interpretation. Custom HLS-generated 3×3 convolution + ReLU engine, MicroBlaze soft processor, AXI4-Stream + AXI DMA zero-copy streaming, embedded-C orchestration over a 32 KB shared AXI BRAM - **3× faster** than a CPU-only baseline.
-
-`Vitis HLS` `MicroBlaze` `AXI DMA` `Artix-7`
-[**→ Repo**](https://github.com/anujgite10-10/cnn_accelerator) · [**→ Details**](https://drive.google.com/file/d/1rGhs4OCVRPC3YJpY63kxEdLZqpzQNQxb/view)
-</details>
-
-<details>
 <summary><b>🧠 Real-Time Robotic Hand Mirroring Using Bionic Retina and Spiking Neural Networks (SNNs)</b></summary>
 <br/>
 
-FPGA-based neuromorphic vision system for real-time robotic hand mirroring on AMD Zynq-7000 ZC706, integrating a 4-stage bionic retina, 5-layer LIF SNN accelerator with 256 parallel PEs, INT8 quantization and spike-driven computation, and a spike-to-PWM interface for controlling a physical 5-DOF robotic hand.
+FPGA-based neuromorphic vision system for real-time robotic hand mirroring on AMD Zynq-7000 FPGAs (ZC706 and PYNQ-Z2), integrating a 4-stage bionic retina, 5-layer LIF SNN accelerator with 256 parallel PEs, INT8 quantization and spike-driven computation, and a spike-to-PWM interface for controlling a physical 5-DOF robotic hand.
 
-`PYNQ-Z2` `Spiking Neural Networks` `AXI IP` `SystemVerilog`
-[**→ Details**](https://drive.google.com/file/d/1krzYhVngimTeE4V_nxtorMpj1GheehrL/view)
+`ZC706` `PYNQ-Z2` `Spiking Neural Networks` `AXI IP` `SystemVerilog`
+[**→ Details**](https://drive.google.com/file/d/1krzYhVngimTeE4V_nxtorMpj1GheehrL/view) · [**→ Demo**](https://drive.google.com/drive/folders/1uFLYAyrNr808SFKMvIqJSTLkdU-xQXD1)
 </details>
 
 <details>
@@ -155,13 +125,43 @@ Subthreshold CMOS neuromorphic processing core implementing a 12T Leaky Integrat
 [**→ Repo**](https://github.com/anujgite10-10/subthreshold-neuromorphic-lif-stdp)
 </details>
 
+<details>
+<summary><b>🌱 SkyView AI – Autonomous Planetary Agricultural Intelligence System</b></summary>
+<br/>
+
+FPGA-accelerated sensor fusion & rain-prediction logic in Verilog on a Xilinx ZC706 - **4.2× throughput** over an ARM Cortex-A9 baseline at ~18k LUTs / ~25k FFs / 50 DSP48s / 25 BRAMs. Paired with an ESP32 + LoRa + MQTT telemetry layer and a multi-agent AI pipeline for hyperlocal forecasting and farmer alerts.
+
+`Verilog` `Zynq Fabric` `LoRa` `MQTT` `Multi-Agent AI`
+[**→ Repo**](https://github.com/vvinayakkk/skyview-ai) · [**→ Live Demo**](https://skyview-ai.vercel.app)
+</details>
+
+<details>
+<summary><b>⚙️ NeurISA - Custom RISC-V ISA Extension</b></summary>
+<br/>
+
+Extended the NEORV32 soft-core with **12+ custom SIMD instructions** for hardware-accelerated CNN/ML inference - encoding, decode logic & datapath in Verilog, with a dedicated CNN acceleration engine. Validated on Zynq-7000 ZC706 in Vivado: **13.3× inference speedup** vs. software baseline on MNIST.
+
+`NEORV32` `Custom SIMD ISA` `ModelSim` `Zynq-7000`
+[**→ Repo**](https://github.com/anujgite10-10/neurisa-riscv-cnn-accelerator)
+</details>
+
+<details>
+<summary><b>🩻 Real-Time MRI Analysis - CNN Inference Pipeline</b></summary>
+<br/>
+
+Full SoC CNN inference accelerator on Xilinx Artix-7 for real-time MRI interpretation. Custom HLS-generated 3×3 convolution + ReLU engine, MicroBlaze soft processor, AXI4-Stream + AXI DMA zero-copy streaming, embedded-C orchestration over a 32 KB shared AXI BRAM - **3× faster** than a CPU-only baseline.
+
+`Vitis HLS` `MicroBlaze` `AXI DMA` `Artix-7`
+[**→ Repo**](https://github.com/anujgite10-10/cnn_accelerator) · [**→ Details**](https://drive.google.com/file/d/1rGhs4OCVRPC3YJpY63kxEdLZqpzQNQxb/view)
+</details>
+
 ## `03` &nbsp;// Hackathon Ledger
 
 <div align="center">
 
 | Result | Event | Track |
 |:---:|:---|:---|
-| 🥈 2nd | **Google Solution Challenge 2026** · Google, India | Global |
+| 🥈 2nd | **Google Solution Challenge 2026** · Google, India · ~38,300 teams | AI |
 | 🥈 2nd | **AMD Slingshot 2026 Regional Round** · AMD, India | Hardware / FPGA |
 | 🥇 1st | **Agnels Tech Mania 2026 Hackathon** | Hardware |
 | 🥈 2nd | **BugBuster 2.0 National Hardware Hackathon** · 520+ teams | Hardware Verification |
@@ -171,6 +171,7 @@ Subthreshold CMOS neuromorphic processing core implementing a 12T Leaky Integrat
 | 🥈 2nd | **Agritech 2026 Hackathon** · KJ Somaiya | AgriTech |
 | 🎖 Domain Winner | **HackFusion** · IEEE SPIT & IEEE UMIT | IoT |
 | 🏅 Top 100 / 1392 | **DIR-V Grand Challenge 2025** · C2S, MeitY, Govt. of India | RISC-V SoC |
+| 🏅 4th Runner-Up | **ChipMonk Hackathon** · National | Chip Design |
 | 🎖 Best Simulation | **BugBuster 3.0** | Simulation |
 | 🥇 1st | **National Case Study Competition** · IIT Madras & IIM Lucknow | Strategy |
 
