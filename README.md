@@ -35,7 +35,7 @@ $ current_focus
 > Neuromorphic hardware: spiking neural networks on FPGAs and subthreshold CMOS neurons for low-power healthcare monitoring.
 
 $ also_building
-> RISC-V: custom ISA extensions, AI-driven verification, and RTL-to-GDSII physical design.
+> FPGA accelerator design, RISC-V custom ISA extensions, AI-driven verification, and RTL-to-GDSII physical design.
 
 $ status
 > Google Solution Challenge '26 — 2nd  |  AMD Slingshot '26 — Regional Runner-Up
