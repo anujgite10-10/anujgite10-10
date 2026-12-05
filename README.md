@@ -2,7 +2,7 @@
 
 <img src="assetswaveform_sim.png.png" width="100%" alt="Post P&R Physical Design Layout"/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=210&section=header&text=ANUJ%20GITE&fontSize=68&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=&descAlignY=60" width="100%"/>
+<img src="neuron_network.svg" width="100%" alt="Anuj Gite: animated network of neurons passing signals from axon to axon"/>
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1200&color=00F0FF&center=true&vCenter=true&width=650&lines=Neuromorphic+Hardware+%7C+SNNs+on+FPGA;Verilog+%7C+SystemVerilog+%7C+RTL+to+GDSII;RISC-V+Custom+ISA+Extensions;FPGA+Acceleration+%7C+Edge+AI+SoCs;11x+National+Hackathon+Winner" alt="Typing SVG" />
@@ -42,7 +42,7 @@ $ status
 ```
 
 <div align="center">
-  <img src="neuron_spikes.svg" width="100%" alt="Animated leaky integrate-and-fire neuron: membrane potential charging to threshold and spiking"/>
+  <img src="axon_divider.svg" width="100%" alt="Animated spike pulses travelling along an axon"/>
 </div>
 
 ## `01` &nbsp;// Toolchain
