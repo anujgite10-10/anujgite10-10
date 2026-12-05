@@ -38,7 +38,7 @@ $ also_building
 > RISC-V: custom ISA extensions, AI-driven verification, and RTL-to-GDSII physical design.
 
 $ status
-> 5 papers under review  |  Google Solution Challenge '26 — 2nd  |  AMD Slingshot '26 — Regional Runner-Up
+> Google Solution Challenge '26 — 2nd  |  AMD Slingshot '26 — Regional Runner-Up
 ```
 
 <div align="center">
