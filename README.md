@@ -5,7 +5,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=210&section=header&text=ANUJ%20GITE&fontSize=68&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=&descAlignY=60" width="100%"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1200&color=00F0FF&center=true&vCenter=true&width=650&lines=Verilog+%7C+SystemVerilog+%7C+RTL+to+GDSII;RISC-V+Custom+ISA+Extensions;FPGA+Acceleration+%7C+Edge+AI+SoCs;11x+National+Hackathon+Winner" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1200&color=00F0FF&center=true&vCenter=true&width=650&lines=Neuromorphic+Hardware+%7C+SNNs+on+FPGA;Verilog+%7C+SystemVerilog+%7C+RTL+to+GDSII;RISC-V+Custom+ISA+Extensions;FPGA+Acceleration+%7C+Edge+AI+SoCs;11x+National+Hackathon+Winner" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -28,15 +28,21 @@ $ whoami
 $ location
 > Mumbai, India
 
+$ current_role
+> Research Intern, SPIN-NEURO-QUANTUM AI Group, IIT Bombay
+
 $ current_focus
-> Designing silicon from RTL to GDSII, verifying hardware, and pushing RISC-V beyond the standard ISA.
+> Neuromorphic hardware: spiking neural networks on FPGAs and subthreshold CMOS neurons for low-power healthcare monitoring.
+
+$ also_building
+> RISC-V: custom ISA extensions, AI-driven verification, and RTL-to-GDSII physical design.
 
 $ status
-> 11x national hackathon winner  |  Google Solution Challenge '26 — 2nd  |  AMD Slingshot '26 — Regional Runner-Up
+> 5 papers under review  |  Google Solution Challenge '26 — 2nd  |  AMD Slingshot '26 — Regional Runner-Up
 ```
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/main/images/2v6t8n.gif" width="100%" height="4px"/>
+  <img src="neuron_spikes.svg" width="100%" alt="Animated leaky integrate-and-fire neuron: membrane potential charging to threshold and spiking"/>
 </div>
 
 ## `01` &nbsp;// Toolchain
@@ -90,7 +96,7 @@ $ status
 </div>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/main/images/2v6t8n.gif" width="100%" height="4px"/>
+  <img src="axon_divider.svg" width="100%" alt="Animated spike pulses travelling along an axon"/>
 </div>
 
 ## `02` &nbsp;// Core IP & Featured Builds
@@ -178,25 +184,21 @@ Full SoC CNN inference accelerator on Xilinx Artix-7 for real-time MRI interpret
 </div>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/main/images/2v6t8n.gif" width="100%" height="4px"/>
+  <img src="axon_divider.svg" width="100%" alt="Animated spike pulses travelling along an axon"/>
 </div>
 
 ## `04` &nbsp;// Live Metrics
 
 <div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=anujgite10-10&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f0ff&icon_color=00f0ff&text_color=c9d1d9" width="49%"/>
-<img src="https://streak-stats.demolab.com/?user=anujgite10-10&theme=tokyonight&hide_border=true&background=0d1117&ring=00f0ff&fire=00f0ff&currStreakLabel=00f0ff" width="49%"/>
-<br/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anujgite10-10&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f0ff&text_color=c9d1d9" width="49%"/>
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=anujgite10-10&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=00f0ff&line=00f0ff&point=ffffff" width="49%"/>
+<img src="https://streak-stats.demolab.com/?user=anujgite10-10&theme=tokyonight&hide_border=true&background=0d1117&ring=00f0ff&fire=00f0ff&currStreakLabel=00f0ff" width="70%"/>
 </div>
 
-<!--
-Optional: animated contribution snake. Add a repo Action (contribution-snake) that
-generates github-contribution-grid-snake.svg on a schedule, then swap the src below.
--->
 <div align="center">
-<img src="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake-dark.svg" width="100%"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anujgite10-10/anujgite10-10/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/anujgite10-10/anujgite10-10/output/github-contribution-grid-snake.svg" />
+  <img alt="Snake eating my GitHub contribution graph" src="https://raw.githubusercontent.com/anujgite10-10/anujgite10-10/output/github-contribution-grid-snake-dark.svg" width="100%" />
+</picture>
 </div>
 
 <div align="center">
