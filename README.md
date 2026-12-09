@@ -108,7 +108,7 @@ $ status
 End-to-end framework to design, verify, and physically implement a security-hardened RISC-V SoC - closed-loop AI verification using an RL agent to fuzz the processor plus an LLM for gap analysis. **100% functional & security coverage**, full timing closure, **zero DRC, LVS clean** on SkyWater 130nm.
 
 `RISC-V` `RL Verification` `SkyWater 130nm` `Physical Design`
-[**→ Repo**](https://github.com/anujgite10-10/rl-driven-security-verification-riscv-soc)
+[**→ Repo**](https://github.com/anujgite10-10/rl-driven-security-verification-riscv-soc) · [**→ Details**](https://drive.google.com/file/d/1E1vC-HfESEmLhPAwboVbTIaaFqI3jggk/view)
 </details>
 
 <details>
@@ -118,7 +118,7 @@ End-to-end framework to design, verify, and physically implement a security-hard
 FPGA-based neuromorphic vision system for real-time robotic hand mirroring on AMD Zynq-7000 FPGAs (ZC706 and PYNQ-Z2), integrating a 4-stage bionic retina, 5-layer LIF SNN accelerator with 256 parallel PEs, INT8 quantization and spike-driven computation, and a spike-to-PWM interface for controlling a physical 5-DOF robotic hand.
 
 `ZC706` `PYNQ-Z2` `Spiking Neural Networks` `AXI IP` `SystemVerilog`
-[**→ Details**](https://drive.google.com/file/d/1krzYhVngimTeE4V_nxtorMpj1GheehrL/view) · [**→ Demo**](https://drive.google.com/drive/folders/1uFLYAyrNr808SFKMvIqJSTLkdU-xQXD1)
+[**→ Details**](https://drive.google.com/file/d/1gD4x4FhsCKSgrYH6LnaFVnN-pcNWoFaf/view) · [**→ Demo**](https://drive.google.com/drive/folders/1uFLYAyrNr808SFKMvIqJSTLkdU-xQXD1)
 </details>
 
 <details>
