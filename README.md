@@ -148,7 +148,7 @@ FPGA-accelerated sensor fusion & rain-prediction logic in Verilog on a Xilinx ZC
 Extended the NEORV32 soft-core with **12+ custom SIMD instructions** for hardware-accelerated CNN/ML inference - encoding, decode logic & datapath in Verilog, with a dedicated CNN acceleration engine. Validated on Zynq-7000 ZC706 in Vivado: **13.3× inference speedup** vs. software baseline on MNIST.
 
 `NEORV32` `Custom SIMD ISA` `ModelSim` `Zynq-7000`
-[**→ Repo**](https://github.com/anujgite10-10/neurisa-riscv-cnn-accelerator)
+[**→ Repo**](https://github.com/anujgite10-10/neurisa-riscv-cnn-accelerator) · [**→ Details**](https://drive.google.com/file/d/1KlRRinZ0CJo0e4mZjRYmuCgJOS0_MWw7/view)
 </details>
 
 <details>
@@ -160,7 +160,6 @@ Full SoC CNN inference accelerator on Xilinx Artix-7 for real-time MRI interpret
 `Vitis HLS` `MicroBlaze` `AXI DMA` `Artix-7`
 [**→ Repo**](https://github.com/anujgite10-10/cnn_accelerator) · [**→ Details**](https://drive.google.com/file/d/1rGhs4OCVRPC3YJpY63kxEdLZqpzQNQxb/view)
 </details>
-
 ## `03` &nbsp;// Hackathon Ledger
 
 <div align="center">
