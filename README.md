@@ -105,10 +105,10 @@ $ status
 <summary><b>🔐 RL-Driven Security Verification RISC-V SoC</b></summary>
 <br/>
 
-End-to-end framework to design, verify, and physically implement a security-hardened RISC-V SoC - closed-loop AI verification using an RL agent to fuzz the processor plus an LLM for gap analysis. **100% functional & security coverage**, full timing closure, **zero DRC, LVS clean** on SkyWater 130nm.
+End-to-end framework to design, verify, and physically implement a security-hardened RISC-V SoC - closed-loop PPO test selection with six cycle-level security oracles and mutation-driven oracle closure. **100% mutation score** with zero false alarms, **3.4× faster coverage closure** than random testing, **4 real RTL security defects** found, and full RTL-to-GDSII on SkyWater 130nm (**+1.60 ns slack @ 50 MHz**).
 
-`RISC-V` `RL Verification` `SkyWater 130nm` `Physical Design`
-[**→ Repo**](https://github.com/anujgite10-10/rl-driven-security-verification-riscv-soc) · [**→ Details**](https://drive.google.com/file/d/1E1vC-HfESEmLhPAwboVbTIaaFqI3jggk/view)
+`RISC-V` `RL Verification` `Mutation Testing` `SkyWater 130nm` `Physical Design`
+[**→ Repo**](https://github.com/anujgite10-10/rl-driven-security-verification-riscv-soc) · [**→ Details**](https://drive.google.com/file/d/1iQGV5J9aUukzyKwtX-sxRX9JFgmYdRiV/view) · [**→ Paper**](https://drive.google.com/file/d/1cuLVDVRjOJJc1o9aFLxmTmPL20KbhI9z/view)
 </details>
 
 <details>
