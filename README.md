@@ -112,6 +112,16 @@ End-to-end framework to design, verify, and physically implement a security-hard
 </details>
 
 <details>
+<summary><b>🔬 LIF-16: Event-Driven Spiking Neuron Array ASIC</b></summary>
+<br/>
+
+16-neuron leaky integrate-and-fire (LIF) array in Verilog, taken from RTL to GDSII on SkyWater 130nm through Tiny Tapeout - address-event spike I/O with a round-robin output arbiter, programmable threshold, leak and refractory period, and a per-neuron integrated clock gate so idle neurons receive no clock edges (**16–80× fewer neuron clock edges**). A shared integrate-and-fire datapath fits all 16 neurons in two tiles (**161 × 226 µm**); timing closed at **50 MHz across all 9 STA corners** (slow-corner slack **−3.88 → +1.03 ns** via datapath restructuring and buffer-cell fixes), with **zero DRC/LVS violations** and **0 mismatches** against a cycle-accurate reference model over 100k random cycles at RTL and gate level.
+
+`Neuromorphic ASIC` `Verilog` `Clock Gating` `SkyWater 130nm` `Tiny Tapeout`
+[**→ Repo**](https://github.com/anujgite10-10/tt-lif16) · [**→ 3D Layout**](https://anujgite10-10.github.io/tt-lif16/)
+</details>
+
+<details>
 <summary><b>🧠 Real-Time Robotic Hand Mirroring Using Bionic Retina and Spiking Neural Networks (SNNs)</b></summary>
 <br/>
 
@@ -160,6 +170,7 @@ Full SoC CNN inference accelerator on Xilinx Artix-7 for real-time MRI interpret
 `Vitis HLS` `MicroBlaze` `AXI DMA` `Artix-7`
 [**→ Repo**](https://github.com/anujgite10-10/cnn_accelerator) · [**→ Details**](https://drive.google.com/file/d/1rGhs4OCVRPC3YJpY63kxEdLZqpzQNQxb/view)
 </details>
+
 ## `03` &nbsp;// Hackathon Ledger
 
 <div align="center">
