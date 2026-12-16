@@ -102,16 +102,6 @@ $ status
 ## `02` &nbsp;// Core IP & Featured Builds
 
 <details open>
-<summary><b>🔐 RL-Driven Security Verification RISC-V SoC</b></summary>
-<br/>
-
-End-to-end framework to design, verify, and physically implement a security-hardened RISC-V SoC - closed-loop PPO test selection with six cycle-level security oracles and mutation-driven oracle closure. **100% mutation score** with zero false alarms, **3.4× faster coverage closure** than random testing, **4 real RTL security defects** found, and full RTL-to-GDSII on SkyWater 130nm (**+1.60 ns slack @ 50 MHz**).
-
-`RISC-V` `RL Verification` `Mutation Testing` `SkyWater 130nm` `Physical Design`
-[**→ Repo**](https://github.com/anujgite10-10/rl-driven-security-verification-riscv-soc) · [**→ Details**](https://drive.google.com/file/d/1iQGV5J9aUukzyKwtX-sxRX9JFgmYdRiV/view)
-</details>
-
-<details>
 <summary><b>🔬 LIF-16: Event-Driven Spiking Neuron Array ASIC</b></summary>
 <br/>
 
@@ -119,6 +109,16 @@ End-to-end framework to design, verify, and physically implement a security-hard
 
 `Neuromorphic ASIC` `Verilog` `Clock Gating` `SkyWater 130nm` `Tiny Tapeout`
 [**→ Repo**](https://github.com/anujgite10-10/tt-lif16) · [**→ 3D Layout**](https://anujgite10-10.github.io/tt-lif16/)
+</details>
+
+<details>
+<summary><b>🔐 RL-Driven Security Verification RISC-V SoC</b></summary>
+<br/>
+
+End-to-end framework to design, verify, and physically implement a security-hardened RISC-V SoC - closed-loop PPO test selection with six cycle-level security oracles and mutation-driven oracle closure. **100% mutation score** with zero false alarms, **3.4× faster coverage closure** than random testing, **4 real RTL security defects** found, and full RTL-to-GDSII on SkyWater 130nm (**+1.60 ns slack @ 50 MHz**).
+
+`RISC-V` `RL Verification` `Mutation Testing` `SkyWater 130nm` `Physical Design`
+[**→ Repo**](https://github.com/anujgite10-10/rl-driven-security-verification-riscv-soc) · [**→ Details**](https://drive.google.com/file/d/1iQGV5J9aUukzyKwtX-sxRX9JFgmYdRiV/view)
 </details>
 
 <details>
