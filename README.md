@@ -102,6 +102,16 @@ $ status
 ## `02` &nbsp;// Core IP & Featured Builds
 
 <details open>
+<summary><b>🫀 PT-360: Pan-Tompkins Heartbeat (QRS) Detector ASIC</b></summary>
+<br/>
+
+Real-time ECG heartbeat detector in Verilog, taken from RTL to GDSII on SkyWater 130nm through Tiny Tapeout - the Pan-Tompkins algorithm in fixed point on 11-bit, 360 Hz samples: a decimating CIC low-pass, high-pass, derivative, squaring and 150 ms moving-window integrator, then adaptive thresholds with T-wave rejection and search-back that flag each beat with its RR interval and heart rate. Scores **99.78% sensitivity / 99.26% positive predictivity** on all **48 MIT-BIH Arrhythmia records** (WFDB bxb, AAMI EC57), and the RTL matches a bit-exact Python model byte for byte on every record. A sequenced shift-add datapath with 10 clock gates fits in six tiles (**509 × 226 µm**); timing closed at **50 MHz across all 9 STA corners** (**+3.05 ns** worst setup slack), with **zero DRC/LVS violations** and **35.8 µW** post-layout power at a 1 MHz clock (OpenSTA, gate-level switching activity).
+
+`Biomedical ASIC` `QRS Detection` `Fixed-Point DSP` `SkyWater 130nm` `Tiny Tapeout`
+[**→ Repo**](https://github.com/anujgite10-10/tt-pt360) · [**→ 3D Layout**](https://anujgite10-10.github.io/tt-pt360/)
+</details>
+
+<details>
 <summary><b>🔬 LIF-16: Event-Driven Spiking Neuron Array ASIC</b></summary>
 <br/>
 
