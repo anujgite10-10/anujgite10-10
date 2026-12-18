@@ -99,7 +99,34 @@ $ status
   <img src="axon_divider.svg" width="100%" alt="Animated spike pulses travelling along an axon"/>
 </div>
 
-## `02` &nbsp;// Core IP & Featured Builds
+## `02` &nbsp;// Chip Gallery
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="71%">
+      <a href="https://anujgite10-10.github.io/tt-pt360/"><img src="https://raw.githubusercontent.com/anujgite10-10/tt-pt360/main/docs/images/chip_annotated.png" width="100%" alt="PT-360 layout on SkyWater 130nm, 508.76 by 225.76 µm, with the CIC low-pass, high-pass, derivative and square, integrator, QRS detector, RR tracker and sequencer outlined"/></a>
+      <br/><b>🫀 PT-360</b>
+      <br/>Pan-Tompkins heartbeat detector
+      <br/><a href="https://anujgite10-10.github.io/tt-pt360/"><b>→ 3D View</b></a>
+    </td>
+    <td align="center" valign="top" width="29%">
+      <a href="https://anujgite10-10.github.io/tt-lif16/"><img src="https://raw.githubusercontent.com/anujgite10-10/tt-lif16/main/docs/images/chip_annotated.png" width="100%" alt="LIF-16 layout on SkyWater 130nm, 161.00 by 225.76 µm, with the 16 neurons, spike arbiter, input stage and integrate-and-fire datapath outlined"/></a>
+      <br/><b>🔬 LIF-16</b>
+      <br/>16-neuron LIF array
+      <br/><a href="https://anujgite10-10.github.io/tt-lif16/"><b>→ 3D View</b></a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" colspan="2">
+      <a href="https://github.com/anujgite10-10/rl-driven-security-verification-riscv-soc#51-chip-layout"><img src="https://raw.githubusercontent.com/anujgite10-10/rl-driven-security-verification-riscv-soc/main/docs/chip/chip_layout_annotated.png" width="100%" alt="RISC-V security SoC layout on SkyWater 130nm, 1.5 by 1.5 mm, standard cells coloured by RTL module around four OpenRAM SRAM macros, with cell area by module"/></a>
+      <br/><b>🔐 RISC-V Security SoC</b>
+      <br/>1.5 × 1.5 mm · 4 OpenRAM SRAM macros
+      <br/><a href="https://github.com/anujgite10-10/rl-driven-security-verification-riscv-soc#51-chip-layout"><b>→ Layout</b></a>
+    </td>
+  </tr>
+</table>
+
+## `03` &nbsp;// Core IP & Featured Builds
 
 <details open>
 <summary><b>🫀 PT-360: Pan-Tompkins Heartbeat (QRS) Detector ASIC</b></summary>
@@ -181,7 +208,7 @@ Full SoC CNN inference accelerator on Xilinx Artix-7 for real-time MRI interpret
 [**→ Repo**](https://github.com/anujgite10-10/cnn_accelerator) · [**→ Details**](https://drive.google.com/file/d/1rGhs4OCVRPC3YJpY63kxEdLZqpzQNQxb/view)
 </details>
 
-## `03` &nbsp;// Hackathon Ledger
+## `04` &nbsp;// Hackathon Ledger
 
 <div align="center">
 
@@ -207,7 +234,7 @@ Full SoC CNN inference accelerator on Xilinx Artix-7 for real-time MRI interpret
   <img src="axon_divider.svg" width="100%" alt="Animated spike pulses travelling along an axon"/>
 </div>
 
-## `04` &nbsp;// Live Metrics
+## `05` &nbsp;// Live Metrics
 
 <div align="center">
 <img src="https://streak-stats.demolab.com/?user=anujgite10-10&theme=tokyonight&hide_border=true&background=0d1117&ring=00f0ff&fire=00f0ff&currStreakLabel=00f0ff" width="70%"/>
