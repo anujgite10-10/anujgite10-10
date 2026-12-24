@@ -72,7 +72,7 @@ $ status
   </tr>
   <tr>
     <td align="center" valign="top" colspan="2">
-      <a href="https://github.com/anujgite10-10/rl-driven-security-verification-riscv-soc#51-chip-layout"><img src="chips/riscv_soc_dark.png" width="100%" alt="RISC-V security SoC layout on SkyWater 130nm, 1.5 by 1.5 mm, standard cells coloured by RTL module around four OpenRAM SRAM macros, with cell area by module"/></a>
+      <a href="https://github.com/anujgite10-10/rl-driven-security-verification-riscv-soc#51-chip-layout"><img src="chips/riscv_soc.png" width="100%" alt="RISC-V security SoC layout on SkyWater 130nm, 1.5 by 1.5 mm, standard cells coloured by RTL module around four OpenRAM SRAM macros"/></a>
       <br/><b>🔐 RISC-V Security SoC</b>
       <br/>1.5 × 1.5 mm · 4 OpenRAM SRAM macros
       <br/><a href="https://github.com/anujgite10-10/rl-driven-security-verification-riscv-soc#51-chip-layout"><b>→ Layout</b></a>
