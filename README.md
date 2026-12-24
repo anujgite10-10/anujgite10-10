@@ -49,6 +49,14 @@ $ status
 
 <table>
   <tr>
+    <td align="center" valign="top" colspan="2">
+      <a href="https://anujgite10-10.github.io/stridesense/"><img src="https://raw.githubusercontent.com/anujgite10-10/stridesense/main/docs/images/chip_annotated.jpg" width="62%" alt="StrideSense layout on SkyWater 130nm, 1.262 by 1.380 mm, with the parameter and state SRAMs, SPI port, spike encoder, event FIFO, sequencer, resonator core, readout and 24 I/O pads labelled"/></a>
+      <br/><b>🚶 StrideSense</b>
+      <br/>Spiking freezing-of-gait detector for Parkinson's · 1.26 × 1.38 mm · 2 OpenRAM SRAM macros
+      <br/><a href="https://anujgite10-10.github.io/stridesense/"><b>→ 3D View</b></a>
+    </td>
+  </tr>
+  <tr>
     <td align="center" valign="top" width="71%">
       <a href="https://anujgite10-10.github.io/tt-pt360/"><img src="https://raw.githubusercontent.com/anujgite10-10/tt-pt360/main/docs/images/chip_annotated.png" width="100%" alt="PT-360 layout on SkyWater 130nm, 508.76 by 225.76 µm, with the CIC low-pass, high-pass, derivative and square, integrator, QRS detector, RR tracker and sequencer outlined"/></a>
       <br/><b>🫀 PT-360</b>
@@ -130,6 +138,16 @@ $ status
 ## `03` &nbsp;// Core IP & Featured Builds
 
 <details open>
+<summary><b>🚶 StrideSense: Event-Driven Freezing-of-Gait Detector ASIC</b></summary>
+<br/>
+
+Neuromorphic chip that detects freezing of gait in Parkinson's disease from three motion sensors and triggers a vibration cue, written in Verilog and taken from RTL to GDSII on SkyWater 130nm with OpenROAD - a send-on-change spike encoder feeds **64 resonate-and-fire neurons** time-shared on one multiplier-free shift-add datapath, with two 1 KB SRAM macros and weights loaded over SPI. In simulation on the **Daphnet** dataset (10 patients, 237 freezes), it scores **71.4% sensitivity / 84.8% specificity** on patients held out of training, with a ROC AUC of **0.87 vs 0.75** for the standard freeze index. The RTL matches the integer model with **0 mismatches** over 1,920 steps of real patient data; the **1.26 × 1.38 mm** layout meets timing at **10 MHz in slow, typical and fast corners**, with matching LVS, zero metal-layer DRC violations and an estimated **88 µW** core power at a 500 kHz clock (post-layout, pads excluded).
+
+`Neuromorphic ASIC` `Resonate-and-Fire SNN` `Parkinson's Gait` `SkyWater 130nm` `OpenROAD`
+[**→ Repo**](https://github.com/anujgite10-10/stridesense) · [**→ 3D Layout**](https://anujgite10-10.github.io/stridesense/)
+</details>
+
+<details>
 <summary><b>🫀 PT-360: Pan-Tompkins Heartbeat (QRS) Detector ASIC</b></summary>
 <br/>
 
